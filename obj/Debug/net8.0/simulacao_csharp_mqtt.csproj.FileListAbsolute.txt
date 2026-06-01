@@ -1,0 +1,17 @@
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\bin\Debug\net8.0\simulacao_csharp_mqtt.exe
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\bin\Debug\net8.0\simulacao_csharp_mqtt.deps.json
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\bin\Debug\net8.0\simulacao_csharp_mqtt.runtimeconfig.json
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\bin\Debug\net8.0\simulacao_csharp_mqtt.dll
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\bin\Debug\net8.0\simulacao_csharp_mqtt.pdb
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\bin\Debug\net8.0\MQTTnet.dll
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.csproj.AssemblyReference.cache
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.AssemblyInfoInputs.cache
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.AssemblyInfo.cs
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.csproj.CoreCompileInputs.cache
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulaca.B89D58B5.Up2Date
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.dll
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\refint\simulacao_csharp_mqtt.dll
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.pdb
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\simulacao_csharp_mqtt.genruntimeconfig.cache
+C:\Users\476849624\Documents\Gabriel Cavalheiro\ROTINAS\simulacao_csharp_mqtt\obj\Debug\net8.0\ref\simulacao_csharp_mqtt.dll
